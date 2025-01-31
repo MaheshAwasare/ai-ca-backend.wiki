@@ -298,13 +298,9 @@ redis-cli ping
 tail -f /var/log/ai-chat-widget/app.log
 ```
 
-## Support
 
-### Contact Information
-- Technical Support: support@jaicalink.com
-- Emergency: +1-XXX-XXX-XXXX
-- Documentation: https://docs.jaicalink.com
-- Status Page: https://status.jaicalink.com
+
+
 
 ---
 
