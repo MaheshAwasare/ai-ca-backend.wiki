@@ -20,6 +20,7 @@ The backend is built using Flask and implements a secure API with JWT authentica
 - **PostgreSQL Database**: Stores user and API key data
 - **Redis Cache**: Optional caching layer for performance
 - **HuggingFace Integration**: AI model integration
+- **Local Ollama**: Optional local model support
 
 ### System Flow
 ```mermaid
@@ -28,8 +29,9 @@ graph LR
     B --> C[JWT Auth]
     B --> D[Database]
     B --> E[HuggingFace API]
-    D --> F[User Data]
-    D --> G[API Keys]
+    B -.-> F[Local Ollama]
+    D --> G[User Data]
+    D --> H[API Keys]
 ```
 
 ## Database Schema
